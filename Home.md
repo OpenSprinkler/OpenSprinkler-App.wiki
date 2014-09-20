@@ -12,7 +12,7 @@ OpenSprinkler is an open-source Internet web-based sprinkler timer / controller 
 * Change and disable rain delay
 * Multiple supported languages (Afrikaans, Czech, Chinese, French, German, Hebrew, Hungarian, Italian, Mongolian, Norwegian, Polish, Portuguese, Slovak, Slovenian and Spanish)
 
-Screenshots:  
+##Screenshots
 <a href="https://albahra.com/sprinklers/img/home.png"><img src="https://albahra.com/sprinklers/img/home.png" width="100"/></a>
 <a href="https://albahra.com/sprinklers/img/preview.png"><img src="https://albahra.com/sprinklers/img/preview.png" width="100"/></a>
 <a href="https://albahra.com/sprinklers/img/log_graph.png"><img src="https://albahra.com/sprinklers/img/log_graph.png" width="100"/></a>
@@ -20,8 +20,8 @@ Screenshots:
 <a href="https://albahra.com/sprinklers/img/raindelay.png"><img src="https://albahra.com/sprinklers/img/raindelay.png" width="100"/></a>
 <a href="https://albahra.com/sprinklers/img/runonce.png"><img src="https://albahra.com/sprinklers/img/runonce.png" width="100"/></a>
 
-##Useful Pages:
+##Useful Pages
 * [[Getting Started]]
 
-##Troubleshooting:
+##Troubleshooting
 * [Helpdesk](http://support.opensprinkler.com)
