@@ -21,8 +21,7 @@ Screenshots:
 <a href="https://albahra.com/sprinklers/img/runonce.png"><img src="https://albahra.com/sprinklers/img/runonce.png" width="100"/></a>
 
 ##Useful Pages:
-* [[Configuration]]
-* [[Weather Adjustments]]
+* [[Getting Started]]
 
 ##Troubleshooting:
 * [Helpdesk](http://support.opensprinkler.com)
