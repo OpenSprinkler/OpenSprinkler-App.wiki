@@ -4,7 +4,7 @@ Adding a new program is similar between all firmwares however firmware 2.1.0 and
 1. After following the [[Getting Started]] guide and reaching the home page, tap the Edit Programs button
 2. To add a new program, tap the + Add button on the top right corner
 <a href="https://albahra.com/sprinklers/img/guide/programs.png"><img src="https://albahra.com/sprinklers/img/guide/programs.png" width="500"/></a>
-3. You will now be presented with the new program screen. Based on your firmware follow the steps below.
+3. You will now be presented with the new program screen. Based on your firmware follow the steps below and be sure to save your new program by hitting submit in the top right corner or at the bottom of the program page.
 
 ## Firmware 2.1.0 and newer
 
