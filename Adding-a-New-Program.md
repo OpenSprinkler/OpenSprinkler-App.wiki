@@ -16,7 +16,12 @@ Program settings are separated into groups labeled: Basic Settings, Program Type
 
 * **Program Type** - This section allows you to setup the type of program (weekly or interval). For weekly programs, you may select the days of the week the program will run on. For interval programs, you may select the interval in days and how many days until the program starts from creation. This section also allows you to set program restrictions against even or odd days.
 
-* **Stations** - 
- 
+* **Stations** - A list of all stations and next to them the set run time. By default, this is zero seconds which means the station is skipped within the program. By tapping the duration, a popup will appear to input the value in hours, minutes and seconds.
+
+<a href="https://albahra.com/sprinklers/img/guide/program21-bottom-1.png"><img src="https://albahra.com/sprinklers/img/guide/program21-bottom-1.png" width="500"/></a>
+
+* **Additional Start Times** - Here you may add additional start times for your program using one of two methods. The first method, Repeating, is a cycle and soak method allowing you to choose how many times to cycle and how long to let it soak. The second method, Fixed, allows you to set up to three more static start times. You must check the enable checkbox for the start time to be used.
+
+<a href="https://albahra.com/sprinklers/img/guide/program21-bottom-2.png"><img src="https://albahra.com/sprinklers/img/guide/program21-bottom-2.png" width="500"/></a>
 
 ## Firmware prior to 2.1.0
