@@ -22,6 +22,7 @@ OpenSprinkler is an open-source Internet web-based sprinkler timer / controller 
 
 ##Useful Pages
 * [[Getting Started]]
+* [[Adding a New Program]]
 
 ##Troubleshooting
 * [Helpdesk](http://support.opensprinkler.com)
