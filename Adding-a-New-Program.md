@@ -25,3 +25,15 @@ Program settings are separated into groups labeled: Basic Settings, Program Type
 <a href="https://albahra.com/sprinklers/img/guide/program21-bottom-2.png"><img src="https://albahra.com/sprinklers/img/guide/program21-bottom-2.png" width="500"/></a>
 
 ## Firmware prior to 2.1.0
+
+When compared to 2.1.0, earlier programs share a duration time for all stations and the restrictions are only available for weekly programs. Furthermore, the only additional start time option is a repeating program.
+
+<a href="https://albahra.com/sprinklers/img/guide/program183.png"><img src="https://albahra.com/sprinklers/img/guide/program183.png" width="500"/></a>
+
+At the very top you will see the enabled option marking if the program will be scheduled.
+
+Next, you may select the program type between weekly or interval program and their relevant settings.
+
+The stations all share a runtime so a checkbox is provided to include the station in the program.
+
+The start time determines when in the day the program should start and the end time determines a maximum time that the program cannot run past. The program interval refers to the soak time of a typical cycle and soak program however there is one important caveat. The program interval CANNOT be 0 or the program will not be run/scheduled. If you wish for your program to run only once, then use a very high value (such as 23 hours).
