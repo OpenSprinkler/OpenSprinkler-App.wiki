@@ -1,6 +1,6 @@
 ##Javascript Libraries:
 
-* JQuery ([https://bitwiseshiftleft.github.io/sjcl/](https://bitwiseshiftleft.github.io/sjcl/))  
+* JQuery ([http://jquery.com](http://jquery.com))  
 * JQuery Mobile ([http://jquerymobile.com/](http://jquerymobile.com/))  
 * Google map API ([https://developers.google.com/maps/](https://developers.google.com/maps/))
 * JQuery AJAX Retry ([https://github.com/dcherman/jQuery.ajaxRetry](https://github.com/dcherman/jQuery.ajaxRetry))  
