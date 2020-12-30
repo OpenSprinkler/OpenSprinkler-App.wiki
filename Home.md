@@ -1,6 +1,7 @@
 OpenSprinkler is an open-source Internet web-based sprinkler timer / controller built upon the Arduino platform. The application allows you to automatically detect and control your OpenSprinkler irrigation system(s).
 
-##Features
+## Features
+
 * Easy to understand device status
 * Quick program modification
 * Launch ad-hoc or defined programs instantly
@@ -12,16 +13,19 @@ OpenSprinkler is an open-source Internet web-based sprinkler timer / controller 
 * Change and disable rain delay
 * Multiple supported languages (Afrikaans, Czech, Chinese, French, German, Hebrew, Hungarian, Italian, Mongolian, Norwegian, Polish, Portuguese, Slovak, Slovenian and Spanish)
 
-##Screenshots
+## Screenshots
+
 <a href="https://albahra.com/sprinklers/img/home.png"><img src="https://albahra.com/sprinklers/img/home.png" width="100"/></a>
 <a href="https://albahra.com/sprinklers/img/preview.png"><img src="https://albahra.com/sprinklers/img/preview.png" width="100"/></a>
 <a href="https://albahra.com/sprinklers/img/log_graph.png"><img src="https://albahra.com/sprinklers/img/log_graph.png" width="100"/></a>
 <a href="https://albahra.com/opensprinkler/img/program.png"><img src="https://albahra.com/opensprinkler/img/program.png" width="100"/></a>
 <a href="https://albahra.com/sprinklers/img/runonce.png"><img src="https://albahra.com/sprinklers/img/runonce.png" width="100"/></a>
 
-##Useful Pages
+## Useful Pages
+
 * [[Getting Started]]
 * [[Adding a New Program]]
 
-##Troubleshooting
+## Troubleshooting
+
 * [Helpdesk](http://support.opensprinkler.com)
