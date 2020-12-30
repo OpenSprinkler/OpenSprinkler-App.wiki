@@ -1,4 +1,4 @@
-##Javascript Libraries:
+## Javascript Libraries:
 
 * JQuery ([http://jquery.com](http://jquery.com))  
 * JQuery Mobile ([http://jquerymobile.com/](http://jquerymobile.com/))  
