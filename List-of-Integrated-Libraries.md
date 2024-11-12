@@ -10,3 +10,4 @@
 * SunCalc ([https://github.com/mourner/suncalc](https://github.com/mourner/suncalc))  
 * MD5 ([https://github.com/blueimp/JavaScript-MD5](https://github.com/blueimp/JavaScript-MD5))  
 * Stanford Javascript Crypto Library ([https://bitwiseshiftleft.github.io/sjcl/](https://bitwiseshiftleft.github.io/sjcl/))  
+* Datatables.net ([https://datatables.net/license/mit](https://datatables.net))
